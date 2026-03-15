@@ -2,8 +2,19 @@
 <html lang="zxx">
 
 <head>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KF33VPZB');</script>
+    <!-- End Google Tag Manager -->
+
     <meta charset="utf-8">
-    <title>Ramada dhaka</title>
+    <title>Rooms in Ramada</title>
     <link rel="icon" href="images/small-logo.png" type="image/gif" sizes="16x16">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="">
@@ -21,7 +32,12 @@
     <link rel="stylesheet" href="css/colors/brown.css" type="text/css" id="colors">
 </head>
 
-<body>
+<body class="has-menu-bar">
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KF33VPZB" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
 
     <!-- float text begin -->
     <div class="float-text">
@@ -38,22 +54,64 @@
         <!-- header begin -->
         <header class="header-fullwidth menu-expand transparent">
             <div class="container-fluid">
-                <div class="row-fluid">
+                <div class="row">
                     <div class="col-md-12">
-                        <!-- logo begin -->
-                        <div id="logo">
-                            <a href="index.html">
-                                <img class="logo" src="images/Ramada-Logo.png" alt="" height="50"> </a>
-                        </div>
-                        <!-- logo close -->
 
-                        <!-- small button begin -->
-                        <div id="mo-button-open" class="mo-bo-s1">
-                            <div></div>
-                            <div></div>
-                            <div></div>
+                        <div class="de-flex">
+                            <div class="de-flex-col">
+                                <!-- logo begin -->
+                                <div id="logo">
+                                    <a href="index.html">
+                                        <img class="logo" src="images/Ramada-Logo.png" alt="" height="50" width="150">
+                                    </a>
+                                </div>
+                                <!-- logo close -->
+                            </div>
+
+                            <div class=" de-flex-col">
+
+                                <ul id="mainmenu">
+                                    <li>
+                                        <a href="index.html">Home</a>
+                                        <!--  <ul>
+                                            <li><a href="index.html">Fullscreen Slider</a></li>
+                                            <li><a href="index-slider-2.html">Fullscreen Slider 2</a></li>
+                                            <li><a href="index-slider-3.html">Fullscreen Slider 3</a></li>
+                                            <li><a href="index-full-page.html">Full Page</a></li>
+                                            <li><a href="index-video-background.html">Fullsreen Video</a></li>
+                                            <li><a href="index-room-slider-1.html">New: Room Slider 1</a></li>
+                                            <li><a href="index-snowy.html">New: Slider + Snow</a></li>
+                                        </ul> -->
+                                    </li>
+                                    <li><a href="about.html">About</a></li>
+                                    <li>
+                                        <a href="room-2-cols.html">Accommodation</a>
+                                        <!-- <ul>
+                                            <li><a href="room-2-cols.html">2 Columns</a></li>
+                                            <li><a href="room-single.html">Room Single</a></li>
+                                        </ul> -->
+                                    </li>
+                                    <!-- <li><a href="https://www.wyndhamhotels.com/en-uk/ramada/coxs-bazar-bangladesh/ramada-coxs-bazar-kolatoli-beach/rooms-rates?brand_id=ALL&checkInDate=6%2F24%2F2025&checkOutDate=6%2F25%2F2025&useWRPoints=false&children=0&adults=1&rooms=1&loc=ChIJwyi5KurHrTAREAiXaAqeUzs&sessionId=1750732035">Booking</a></li> -->
+
+                                    <li><a href="room.html">Spa & Gym</a></li>
+                                    <li><a href="offer.html">Food & Beverage</a></li>
+                                    <li><a href="conference&meeting.html">Conference & Meeting</a></li>
+                                    <!-- <li><a href="blog.html">Blog</a></li> -->
+                                    <li><a href="gallery.html">Gallery</a></li>
+                                    <li><a href="contact.html">Contact</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="de-flex-col">
+                                <div class="d-extra">
+                                    <a class="btn-main"
+                                        href="https://www.wyndhamhotels.com/en-uk/ramada/coxs-bazar-bangladesh/ramada-coxs-bazar-kolatoli-beach/rooms-rates?brand_id=ALL&checkInDate=6%2F24%2F2025&checkOutDate=6%2F25%2F2025&useWRPoints=false&children=0&adults=1&rooms=1&loc=ChIJwyi5KurHrTAREAiXaAqeUzs&sessionId=1750732035">Booking</a>
+                                </div>
+                                <div id="menu-btn"></div>
+                            </div>
+
                         </div>
-                        <!-- small button close -->
+
                     </div>
                 </div>
             </div>
@@ -92,17 +150,19 @@
                                         </ul> -->
                                     </li>
                                     <li><a href="about.html">About</a></li>
-                                    <li><a href="02-room-2-cols.html">
-                                            Accommodation</a>
+                                    <li><a href="room.html">Accommodation</a>
+
                                         <!-- <ul>
                                             <li><a href="room-2-cols.html">2 Columns</a></li>
                                             <li><a href="room.html">3 Columns</a></li>
                                             <li><a href="room-single.html">Room Single</a></li>
                                         </ul> -->
-                                    </li>
-                                    <li><a href="https://www.wyndhamhotels.com/en-uk/ramada/coxs-bazar-bangladesh/ramada-coxs-bazar-kolatoli-beach/rooms-rates?brand_id=ALL&checkInDate=6%2F24%2F2025&checkOutDate=6%2F25%2F2025&useWRPoints=false&children=0&adults=1&rooms=1&loc=ChIJwyi5KurHrTAREAiXaAqeUzs&sessionId=1750732035">Booking</a></li>
-                                    <li><a href="offer.html">Offers</a></li>
-                                    <li><a href="blog.html">Blog</a></li>
+                                        <!-- <li><a href="https://www.wyndhamhotels.com/en-uk/ramada/coxs-bazar-bangladesh/ramada-coxs-bazar-kolatoli-beach/rooms-rates?brand_id=ALL&checkInDate=6%2F24%2F2025&checkOutDate=6%2F25%2F2025&useWRPoints=false&children=0&adults=1&rooms=1&loc=ChIJwyi5KurHrTAREAiXaAqeUzs&sessionId=1750732035">Booking</a></li> -->
+
+                                    <li><a href="room.html">Spa & Gym</a></li>
+                                    <li><a href="offer.html">Food & Beverage</a></li>
+                                    <li><a href="conference&meeting.html">Conference & Meeting</a></li>
+                                    <!-- <li><a href="blog.html">Blog</a></li> -->
                                     <li><a href="gallery.html">Gallery</a></li>
                                     <li><a href="contact.html">Contact</a></li>
                                 </ul>
@@ -117,7 +177,7 @@
     </div>
     <!-- menu overlay close -->
 
-    <div id="background" data-bgimage="url(images/background/6.jpg) fixed"></div>
+    <div id="background" data-bgimage="url(images/room/11-Twin-Deluxe.jpg) fixed"></div>
     <div id="content-absolute">
 
         <!-- subheader -->
@@ -135,10 +195,10 @@
         <section id="section-main" class="no-bg no-top" aria-label="section-menu">
             <div class="container">
                 <div class="row g-4">
-                    <div class="col-lg-6">
+                    <!-- <div class="col-lg-6">
                         <div class="de-room">
                             <div class="d-image">
-                                <!-- <div class="d-label">only 2 room left</div> -->
+                                <div class="d-label">only 2 room left</div>
                                 <div class="d-details">
                                     <span class="d-meta-1">
                                         <img src="images/ui/user.svg" alt="">2 Guests
@@ -147,17 +207,47 @@
                                         <img src="images/ui/floorplan.svg" alt="">30 ft
                                     </span>
                                 </div>
-                                <a href="room-single.html">
-                                    <img src="images/room/1.jpg" class="img-fluid" alt="">
-                                    <img src="images/room/1-alt.jpg" class="d-img-hover img-fluid" alt="">
+                                <a href="room-one.html">
+                                    <img src="images/room/Twin-Room2.jpg" class="img-fluid" alt="">
+                                    <img src="images/room/Bathroom1.jpg" class="d-img-hover img-fluid" alt="">
                                 </a>
                             </div>
 
                             <div class="d-text">
-                                <h3>Standard Room</h3>
-                                <p>Most hotels and major hospitality companies have set industry standards to classify
-                                    hotel types. An upscale full-service hotel facility offers luxury...</p>
-                                <a href="room-single.html" class="btn-line"><span>Book Now For $29</span></a>
+                                <h3>Twin Deluxe Room</h3>
+                                <p>The Twin Deluxe Room at Ramada dhaka features a stylishly designed living space
+                                    that has two double beds, a separate seating area and 42 inch LED TV with
+                                    international cable channels and cutting edge IPTV facilities...</p>
+                                <a href="room-one.html" class="btn-line"><span>Book Now For $29</span></a>
+                            </div>
+                        </div>
+                    </div> -->
+                    <div class="col-lg-6">
+                        <div class="de-room">
+                            <div class="d-image">
+                                <!-- <div class="d-label">only 1 room left</div> -->
+                                <div class="d-details">
+                                    <span class="d-meta-1">
+                                        <img src="images/ui/user.svg" alt="">2 Guests
+                                    </span>
+                                    <span class="d-meta-2">
+                                        <img src="images/ui/floorplan.svg" alt="">209 Sq.ft
+                                    </span>
+                                </div>
+                                <a href="room-one.html">
+                                    <img src="images/room/Standard Hill King - 1006-6.jpg" class="img-fluid" alt="">
+                                    <img src="images/room/Standard Hill King - 1006-7.jpg" class="d-img-hover img-fluid"
+                                        alt="">
+                                </a>
+                            </div>
+
+                            <div class="d-text">
+                                <h3>Standard Hill View King/Twin</h3>
+                                <p>Experience the epitome of comfort and luxury amidst the natural beauty of Cox's Bazar
+                                    with a stay in our standard hill view room at Ramada...
+                                </p>
+                                <a href="https://www.wyndhamhotels.com/en-uk/ramada/coxs-bazar-bangladesh/ramada-coxs-bazar-kolatoli-beach/rooms-rates?brand_id=ALL&checkInDate=6%2F24%2F2025&checkOutDate=6%2F25%2F2025&useWRPoints=false&children=0&adults=1&rooms=1&loc=ChIJwyi5KurHrTAREAiXaAqeUzs&sessionId=1750732035"
+                                    class="btn-line"><span>Book Now</span></a>
                             </div>
                         </div>
                     </div>
@@ -170,20 +260,21 @@
                                         <img src="images/ui/user.svg" alt="">2 Guests
                                     </span>
                                     <span class="d-meta-2">
-                                        <img src="images/ui/floorplan.svg" alt="">35 ft
+                                        <img src="images/ui/floorplan.svg" alt="">304 Sq.ft
                                     </span>
                                 </div>
-                                <a href="room-single.html">
-                                    <img src="images/room/2.jpg" class="img-fluid" alt="">
-                                    <img src="images/room/2-alt.jpg" class="d-img-hover img-fluid" alt="">
+                                <a href="room-two.html">
+                                    <img src="images/room-single/king-delux-2.jpg" class="img-fluid" alt="">
+                                    <img src="images/room-single/king-delux-3.jpg" class="d-img-hover img-fluid" alt="">
                                 </a>
                             </div>
 
                             <div class="d-text">
-                                <h3>Deluxe Room</h3>
-                                <p>Most hotels and major hospitality companies have set industry standards to classify
-                                    hotel types. An upscale full-service hotel facility offers luxury...</p>
-                                <a href="room-single.html" class="btn-line"><span>Book Now For $39</span></a>
+                                <h3>Ocean Front King/Twin</h3>
+                                <p>Experience the ultimate in seaside luxury and relaxation with a stay in our
+                                    oceanfront view room at Ramada Cox's Bazar....</p>
+                                <a href="https://www.wyndhamhotels.com/en-uk/ramada/coxs-bazar-bangladesh/ramada-coxs-bazar-kolatoli-beach/rooms-rates?brand_id=ALL&checkInDate=6%2F24%2F2025&checkOutDate=6%2F25%2F2025&useWRPoints=false&children=0&adults=1&rooms=1&loc=ChIJwyi5KurHrTAREAiXaAqeUzs&sessionId=1750732035"
+                                    class="btn-line"><span>Book Now</span></a>
                             </div>
                         </div>
                     </div>
@@ -196,20 +287,48 @@
                                         <img src="images/ui/user.svg" alt="">2 Guests
                                     </span>
                                     <span class="d-meta-2">
-                                        <img src="images/ui/floorplan.svg" alt="">40 ft
+                                        <img src="images/ui/floorplan.svg" alt="">364 Sq.ft
                                     </span>
                                 </div>
-                                <a href="room-single.html">
-                                    <img src="images/room/3.jpg" class="img-fluid" alt="">
-                                    <img src="images/room/3-alt.jpg" class="d-img-hover img-fluid" alt="">
+                                <a href="room-three.html">
+                                    <img src="images/room/Super-Deluxe - 1.jpg" class="img-fluid" alt="">
+                                    <img src="images/room/Super-Deluxe - 2.jpg" class="d-img-hover img-fluid" alt="">
                                 </a>
                             </div>
 
                             <div class="d-text">
-                                <h3>Premier Room</h3>
-                                <p>Most hotels and major hospitality companies have set industry standards to classify
-                                    hotel types. An upscale full-service hotel facility offers luxury...</p>
-                                <a href="room-single.html" class="btn-line"><span>Book Now For $49</span></a>
+                                <h3>Super Deluxe</h3>
+                                <p>Experience unparalleled luxury and comfort with a stay in our super deluxe room at
+                                    Ramada Cox's Bazar...</p>
+                                <a href="https://www.wyndhamhotels.com/en-uk/ramada/coxs-bazar-bangladesh/ramada-coxs-bazar-kolatoli-beach/rooms-rates?brand_id=ALL&checkInDate=6%2F24%2F2025&checkOutDate=6%2F25%2F2025&useWRPoints=false&children=0&adults=1&rooms=1&loc=ChIJwyi5KurHrTAREAiXaAqeUzs&sessionId=1750732035"
+                                    class="btn-line"><span>Book Now</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="de-room">
+                            <div class="d-image">
+                                <!-- <div class="d-label">only 2 room left</div> -->
+                                <div class="d-details">
+                                    <span class="d-meta-1">
+                                        <img src="images/ui/user.svg" alt="">2 Guests
+                                    </span>
+                                    <span class="d-meta-2">
+                                        <img src="images/ui/floorplan.svg" alt="">542 Sq.ft
+                                    </span>
+                                </div>
+                                <a href="room-four.html">
+                                    <img src="images/room/Panorama - 1001-4.jpg" class="img-fluid" alt="">
+                                    <img src="images/room/Panorama - 1001-5.jpg" class="d-img-hover img-fluid" alt="">
+                                </a>
+                            </div>
+
+                            <div class="d-text">
+                                <h3>Panaroma Suite</h3>
+                                <p>Experience the pinnacle of luxury and sophistication with a stay in our Panaroma
+                                    Suite with a singular living room at Ramada Cox's Bazar...</p>
+                                <a href="https://www.wyndhamhotels.com/en-uk/ramada/coxs-bazar-bangladesh/ramada-coxs-bazar-kolatoli-beach/rooms-rates?brand_id=ALL&checkInDate=6%2F24%2F2025&checkOutDate=6%2F25%2F2025&useWRPoints=false&children=0&adults=1&rooms=1&loc=ChIJwyi5KurHrTAREAiXaAqeUzs&sessionId=1750732035"
+                                    class="btn-line"><span>Book Now </span></a>
                             </div>
                         </div>
                     </div>
@@ -222,20 +341,23 @@
                                         <img src="images/ui/user.svg" alt="">4 Guests
                                     </span>
                                     <span class="d-meta-2">
-                                        <img src="images/ui/floorplan.svg" alt="">60 ft
+                                        <img src="images/ui/floorplan.svg" alt="">1070 Sq.ft
                                     </span>
                                 </div>
-                                <a href="room-single.html">
-                                    <img src="images/room/4.jpg" class="img-fluid" alt="">
-                                    <img src="images/room/4-alt.jpg" class="d-img-hover img-fluid" alt="">
+                                <a href="room-five.html">
+                                    <img src="images/room/Royal-Suite - 1.jpg" class="img-fluid" alt="">
+                                    <img src="images/room/Royal-Suite - 2.jpg" class="d-img-hover img-fluid" alt="">
                                 </a>
                             </div>
 
                             <div class="d-text">
-                                <h3>Family Suite</h3>
-                                <p>Most hotels and major hospitality companies have set industry standards to classify
-                                    hotel types. An upscale full-service hotel facility offers luxury...</p>
-                                <a href="room-single.html" class="btn-line"><span>Book Now For $59</span></a>
+                                <h3>Royal Suite</h3>
+                                <p>As a guest of the Royal Suite, you'll enjoy exclusive privileges and personalized
+                                    service, including VIP check-in, dedicated concierge assistance, and complimentary
+                                    access to the hotel's premium amenities such as the fitness center and swimming...
+                                </p>
+                                <a href="https://www.wyndhamhotels.com/en-uk/ramada/coxs-bazar-bangladesh/ramada-coxs-bazar-kolatoli-beach/rooms-rates?brand_id=ALL&checkInDate=6%2F24%2F2025&checkOutDate=6%2F25%2F2025&useWRPoints=false&children=0&adults=1&rooms=1&loc=ChIJwyi5KurHrTAREAiXaAqeUzs&sessionId=1750732035"
+                                    class="btn-line"><span>Book Now</span></a>
                             </div>
                         </div>
                     </div>
@@ -248,46 +370,23 @@
                                         <img src="images/ui/user.svg" alt="">4 Guests
                                     </span>
                                     <span class="d-meta-2">
-                                        <img src="images/ui/floorplan.svg" alt="">70 ft
+                                        <img src="images/ui/floorplan.svg" alt="">3350 Sq.ft
                                     </span>
                                 </div>
-                                <a href="room-single.html">
-                                    <img src="images/room/5.jpg" class="img-fluid" alt="">
-                                    <img src="images/room/5-alt.jpg" class="d-img-hover img-fluid" alt="">
-                                </a>
-                            </div>
-
-                            <div class="d-text">
-                                <h3>Luxury Suite</h3>
-                                <p>Most hotels and major hospitality companies have set industry standards to classify
-                                    hotel types. An upscale full-service hotel facility offers luxury...</p>
-                                <a href="room-single.html" class="btn-line"><span>Book Now For $79</span></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="de-room">
-                            <div class="d-image">
-                                <!-- <div class="d-label">only 2 room left</div> -->
-                                <div class="d-details">
-                                    <span class="d-meta-1">
-                                        <img src="images/ui/user.svg" alt="">4 Guests
-                                    </span>
-                                    <span class="d-meta-2">
-                                        <img src="images/ui/floorplan.svg" alt="">90 ft
-                                    </span>
-                                </div>
-                                <a href="room-single.html">
-                                    <img src="images/room/6.jpg" class="img-fluid" alt="">
-                                    <img src="images/room/6-alt.jpg" class="d-img-hover img-fluid" alt="">
+                                <a href="room-six.html">
+                                    <img src="images/room/presidential-1.jpg" class="img-fluid" alt="">
+                                    <img src="images/room/president_suite1.jpg" class="d-img-hover img-fluid" alt="">
                                 </a>
                             </div>
 
                             <div class="d-text">
                                 <h3>Presidential Suite</h3>
-                                <p>Most hotels and major hospitality companies have set industry standards to classify
-                                    hotel types. An upscale full-service hotel facility offers luxury...</p>
-                                <a href="room-single.html" class="btn-line"><span>Book Now For $99</span></a>
+                                <p>Presidential Suite, you will enjoy exclusive privileges and personalized service,
+                                    including VIP check-in, dedicated concierge assistance, and complimentary access to
+                                    the hotel's premium amenities such as the fitness center and swimming pool...
+                                </p>
+                                <a href="https://www.wyndhamhotels.com/en-uk/ramada/coxs-bazar-bangladesh/ramada-coxs-bazar-kolatoli-beach/rooms-rates?brand_id=ALL&checkInDate=6%2F24%2F2025&checkOutDate=6%2F25%2F2025&useWRPoints=false&children=0&adults=1&rooms=1&loc=ChIJwyi5KurHrTAREAiXaAqeUzs&sessionId=1750732035"
+                                    class="btn-line"><span>Book Now</span></a>
                             </div>
                         </div>
                     </div>
@@ -300,8 +399,11 @@
             <div class="subfooter">
                 <div class="container">
                     <div class="row">
-                       <div class="col-md-4">&copy; Ramada by<span class="id-color"> Wyndham</span> </div>
-                        <div class="col-md-4" style="text-align: center;"><a href="https://www.wyndhamhotels.com/en-uk/wyndham-rewards" target="_blank"><img src="images/wr_logo_RGB_solid.svg" height="40" width="150" alt="ramada-rewards-logo"></a></div>
+                        <div class="col-md-4">&copy; Ramada by<span class="id-color"> Wyndham</span> </div>
+                        <div class="col-md-4" style="text-align: center;"><a
+                                href="https://www.wyndhamhotels.com/en-uk/wyndham-rewards" target="_blank"><img
+                                    src="images/wr_logo_RGB_solid.svg" height="40" width="150"
+                                    alt="ramada-rewards-logo"></a></div>
                         <div class="col-md-4 text-right">
                             <div class="social-icons">
                                 <a href="https://www.facebook.com/RamadaCoxbazar?mibextid=ZbWKwL"><i
